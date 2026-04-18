@@ -1,0 +1,102 @@
+﻿
+Config: general (ALT).bat (Type: dpi)
+  Target: US.CF-01 (Cloudflare)
+    HTTP: code=206 size=474.1 KB status=OK
+    TLS1.2: code=206 size=474.1 KB status=OK
+    TLS1.3: code=000 size=0 KB status=FAIL
+  Target: US.CF-02 (Cloudflare)
+    HTTP: code=200 size=624.5 KB status=OK
+    TLS1.2: code=200 size=624.5 KB status=OK
+    TLS1.3: code=000 size=0 KB status=FAIL
+  Target: US.CF-03 (Cloudflare)
+    HTTP: code=206 size=256 KB status=OK
+    TLS1.2: code=206 size=256 KB status=OK
+    TLS1.3: code=000 size=0 KB status=FAIL
+  Target: US.DO-01@0 (DigitalOcean)
+    HTTP: code=200 size=275.9 KB status=OK
+    TLS1.2: code=000 size=0 KB status=FAIL
+    TLS1.3: code=000 size=0 KB status=FAIL
+  Target: US.DO-01@1 (DigitalOcean)
+    HTTP: code=200 size=275.9 KB status=OK
+    TLS1.2: code=000 size=0 KB status=FAIL
+    TLS1.3: code=000 size=0 KB status=FAIL
+  Target: DE.HE-01 (Hetzner)
+    HTTP: code=206 size=80.6 KB status=OK
+    TLS1.2: code=206 size=80.6 KB status=OK
+    TLS1.3: code=000 size=0 KB status=FAIL
+  Target: FI.HE-01 (Hetzner)
+    HTTP: code=000 size=0 KB status=FAIL
+    TLS1.2: code=000 size=0 KB status=FAIL
+    TLS1.3: code=000 size=0 KB status=FAIL
+  Target: FI.HE-02 (Hetzner)
+    HTTP: code=000 size=0 KB status=FAIL
+    TLS1.2: code=000 size=0 KB status=FAIL
+    TLS1.3: code=000 size=0 KB status=FAIL
+  Target: FI.HE-03 (Hetzner)
+    HTTP: code=000 size=0 KB status=FAIL
+    TLS1.2: code=000 size=0 KB status=FAIL
+    TLS1.3: code=000 size=0 KB status=FAIL
+  Target: FI.HE-04 (Hetzner)
+    HTTP: code=000 size=0 KB status=FAIL
+    TLS1.2: code=000 size=0 KB status=FAIL
+    TLS1.3: code=000 size=0 KB status=FAIL
+  Target: FR.OVH-01 (OVH)
+    HTTP: code=000 size=0 KB status=FAIL
+    TLS1.2: code=000 size=0 KB status=FAIL
+    TLS1.3: code=000 size=0 KB status=FAIL
+  Target: FR.OVH-02 (OVH)
+    HTTP: code=000 size=0 KB status=FAIL
+    TLS1.2: code=000 size=0 KB status=FAIL
+    TLS1.3: code=000 size=0 KB status=FAIL
+  Target: SE.OR-01 (Oracle)
+    HTTP: code=206 size=256 KB status=OK
+    TLS1.2: code=206 size=256 KB status=OK
+    TLS1.3: code=000 size=0 KB status=FAIL
+  Target: DE.AWS-01 (AWS)
+    HTTP: code=206 size=256 KB status=OK
+    TLS1.2: code=206 size=256 KB status=OK
+    TLS1.3: code=000 size=0 KB status=FAIL
+  Target: US.AWS-01 (AWS)
+    HTTP: code=202 size=0 KB status=OK
+    TLS1.2: code=202 size=0 KB status=OK
+    TLS1.3: code=000 size=0 KB status=FAIL
+  Target: US.GC-01 (Google Cloud)
+    HTTP: code=206 size=256 KB status=OK
+    TLS1.2: code=206 size=256 KB status=OK
+    TLS1.3: code=000 size=0 KB status=FAIL
+  Target: US.FST-01 (Fastly)
+    HTTP: code=206 size=68.1 KB status=OK
+    TLS1.2: code=206 size=68.1 KB status=OK
+    TLS1.3: code=000 size=0 KB status=FAIL
+  Target: US.FST-02 (Fastly)
+    HTTP: code=206 size=178.4 KB status=OK
+    TLS1.2: code=206 size=178.4 KB status=OK
+    TLS1.3: code=000 size=0 KB status=FAIL
+  Target: PL.AKM-01 (Akamai)
+    HTTP: code=200 size=340 KB status=OK
+    TLS1.2: code=200 size=340 KB status=OK
+    TLS1.3: code=000 size=0 KB status=FAIL
+  Target: PL.AKM-02 (Akamai)
+    HTTP: code=206 size=11 KB status=OK
+    TLS1.2: code=206 size=11 KB status=OK
+    TLS1.3: code=000 size=0 KB status=FAIL
+  Target: US.CDN77-01 (CDN77)
+    HTTP: code=206 size=64.1 KB status=OK
+    TLS1.2: code=206 size=64.1 KB status=OK
+    TLS1.3: code=000 size=0 KB status=FAIL
+  Target: DE.CNTB-01 (Contabo)
+    HTTP: code=404 size=0.3 KB status=OK
+    TLS1.2: code=404 size=0.3 KB status=OK
+    TLS1.3: code=000 size=0 KB status=FAIL
+  Target: FR.SW-01 (Scaleway)
+    HTTP: code=200 size=104.2 KB status=OK
+    TLS1.2: code=200 size=104.2 KB status=OK
+    TLS1.3: code=000 size=0 KB status=FAIL
+  Target: US.CNST-01 (Constant)
+    HTTP: code=206 size=75.4 KB status=OK
+    TLS1.2: code=206 size=75.4 KB status=OK
+    TLS1.3: code=000 size=0 KB status=FAIL
+
+=== ANALYTICS ===
+general (ALT).bat : OK: 34, FAIL: 38, UNSUP: 0, BLOCKED: 0
+Best strategy: general (ALT).bat
